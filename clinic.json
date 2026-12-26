@@ -1,0 +1,217 @@
+{
+  "slug": "vidya-dental-haldwani",
+  "name": "Vidya Dental Care & Implant Centre",
+  "short_name": "Vidya Dental",
+  "brand_mark": "V",
+  "tagline": "Dental Care & Implant Centre · Haldwani",
+  "city": "Haldwani",
+  "area": "Mukhani",
+  "state": "Uttarakhand",
+  "pincode": "263139",
+  "address": "Surya Complex, Pratham Tal (First Floor), in front of Sai Hospital, Mukhani Chauraha, Haldwani, Uttarakhand 263139",
+  "landmark": "Opposite Sai Hospital, Mukhani Chauraha.",
+  "phone_display": "099979 83541",
+  "phone_tel": "+919997983541",
+  "whatsapp": null,
+  "email": null,
+  "rating": 5.0,
+  "review_count": 572,
+  "five_star_count": null,
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Vidya+Dental+Care+Implant+Centre+Haldwani",
+  "maps_embed": null,
+  "site_url": "https://vidya-dental-haldwani-delta.vercel.app",
+  "hours": [
+    {
+      "days": "Monday – Friday",
+      "time": "9:30 AM – 7:00 PM"
+    },
+    {
+      "days": "Saturday",
+      "time": "9:30 AM – 2:00 PM"
+    },
+    {
+      "days": "Sunday",
+      "time": "9:30 AM – 7:00 PM"
+    }
+  ],
+  "hours_summary": "Mon–Fri & Sun 9:30 AM–7 PM · Sat 9:30 AM–2 PM",
+  "open_hours": {
+    "0": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "1": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "2": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "3": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "4": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "5": [
+      [
+        9.5,
+        19
+      ]
+    ],
+    "6": [
+      [
+        9.5,
+        14
+      ]
+    ]
+  },
+  "doctor": {
+    "name": "Dr. Deepak Singh Dixit",
+    "role": "Dentist, Vidya Dental Care & Implant Centre",
+    "qualifications": null,
+    "bio": [
+      "Dr. Deepak Singh Dixit is the named dentist at Vidya Dental Care & Implant Centre, Mukhani, Haldwani. Patient reviews praise his clear explanations, almost painless root canal treatment and careful follow-up.",
+      "His qualification was not reliably verified from public listings, so it is not claimed here — please confirm on your call. Justdial lists the practice as 12 years in healthcare."
+    ],
+    "focus": [
+      "Dental Implants",
+      "Root Canal Treatment",
+      "Crowns & Caps",
+      "Wisdom Tooth Removal"
+    ]
+  },
+  "languages": [
+    "Hindi",
+    "English"
+  ],
+  "services_listed": [
+    "dental-implants",
+    "root-canal",
+    "crowns-bridges",
+    "oral-surgery"
+  ],
+  "facilities": [
+    "Appointments recommended"
+  ],
+  "consult_fee": null,
+  "accent": {
+    "accent": "#5b4bc4",
+    "accent_d": "#46379e",
+    "accent_soft": "#e9e6fb",
+    "ink": "#171233",
+    "ink_2": "#241a4d",
+    "glow": "rgba(91,75,196,.22)"
+  },
+  "images": {
+    "hero": "3845189.jpg",
+    "about": "3845548.jpg",
+    "doctor": "4269370.jpg",
+    "gallery": [
+      "4269361.jpg",
+      "3845189.jpg",
+      "3845548.jpg",
+      "4269370.jpg",
+      "6627562.jpg",
+      "6502306.jpg",
+      "3845736.jpg",
+      "3845763.jpg"
+    ]
+  },
+  "copy": {
+    "hero_lines": [
+      "Gentle implant care in *Haldwani*",
+      "painless RCT at Mukhani"
+    ],
+    "hero_sub": "Vidya Dental Care & Implant Centre, opposite Sai Hospital at Mukhani Chauraha — rated 5.0 from 572 aggregated reviews, with Dr. Deepak Singh Dixit known for painless root canals.",
+    "why_intro": "Why Haldwani patients choose Vidya Dental",
+    "why_points": [
+      [
+        "Painless RCT reputation",
+        "Review after review calls root canal treatment here smooth, precise and painless."
+      ],
+      [
+        "Implant centre",
+        "Implants are in the clinic's name and listed focus, with crowns and caps planned carefully."
+      ],
+      [
+        "Hygiene patients notice",
+        "Patients describe a spotless, well-equipped, hygienic clinic and polite staff."
+      ],
+      [
+        "Mukhani landmark",
+        "Surya Complex, first floor, right opposite Sai Hospital at Mukhani Chauraha."
+      ]
+    ],
+    "about_intro": "Twelve years serving Mukhani and greater Haldwani.",
+    "about_paras": [
+      "Vidya Dental Care & Implant Centre is on the first floor of Surya Complex, opposite Sai Hospital at Mukhani Chauraha, Haldwani. Justdial lists the practice as 12 years in healthcare.",
+      "When checked on 26 December 2026, aggregated reviews showed 5.0 from 572 patients (Justdial showed 4.9 from 587 ratings). Patients praise painless root canals, careful capping, wisdom tooth surgery, hygiene and follow-up care.",
+      "Exact prices depend on examination and materials, so confirm on call — 099979 83541 — before treatment begins."
+    ],
+    "doctor_intro": "Dr. Deepak Singh Dixit is known among patients for professional, clearly explained and almost painless treatment.",
+    "journey_intro": "From diagnosis to final cap, treatment at Vidya Dental is planned step by step.",
+    "reviews_intro": "Real patient words from public reviews of Vidya Dental Care & Implant Centre.",
+    "location_note": "Find us on the first floor of Surya Complex, opposite Sai Hospital, Mukhani Chauraha, Haldwani.",
+    "footer_about": "Vidya Dental Care & Implant Centre, Mukhani, Haldwani — implants, painless RCT and crowns, rated 5.0 across 572 aggregated reviews (checked 26 Dec 2026).",
+    "cta_title": "Smile without fear in *Haldwani*",
+    "cta_sub": "Call 099979 83541 to book at Vidya Dental Care & Implant Centre, Mukhani. Ask about implants, root canal or crowns and get every step explained first.",
+    "seo_title": "Vidya Dental Care & Implant Centre Haldwani — Implants, RCT | 099979 83541",
+    "seo_desc": "Vidya Dental Care & Implant Centre, Mukhani, Haldwani. 5.0 rated (572 reviews). Implants, painless root canal, crowns. Call 099979 83541."
+  },
+  "reviews": [
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal Treatment",
+      "text": "I had severe tooth pain before visiting. After root canal treatment the pain was completely relieved. Dr. Deepak was professional, explained clearly, and treatment was almost painless."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Root Canal & Capping",
+      "text": "Root canal followed by capping was completely painless. The lab technician personally checked the capping colour and size. Staff is very good and hygienic."
+    },
+    {
+      "name": "Anonymous (public review)",
+      "stars": 5,
+      "treatment": "Wisdom Tooth Removal",
+      "text": "Excellent service. My wisdom tooth removal surgery was done very proficiently. The doctor's behaviour is warm and gentle."
+    }
+  ],
+  "faqs": [
+    [
+      "Where is Vidya Dental Care & Implant Centre?",
+      "Surya Complex, first floor, in front of Sai Hospital, Mukhani Chauraha, Haldwani, Uttarakhand 263139."
+    ],
+    [
+      "What are the timings?",
+      "Monday to Friday and Sunday 9:30 AM–7:00 PM; Saturday 9:30 AM–2:00 PM, as per public listings. Confirm on call before visiting."
+    ],
+    [
+      "Who is the doctor?",
+      "Dr. Deepak Singh Dixit is the named dentist in public listings and patient reviews."
+    ],
+    [
+      "How do I book?",
+      "Call 099979 83541. Appointments are recommended."
+    ],
+    [
+      "What does treatment cost?",
+      "No verified price list was found publicly. Exact cost is confirmed after examination — please ask on your call."
+    ]
+  ]
+}
